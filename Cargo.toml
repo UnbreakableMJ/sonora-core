@@ -13,6 +13,7 @@ repository = "https://github.com/sonorahq/sonora-core"
 aes = "0.9"
 ctr = "0.10"
 agent = { path = "crates/agent" }
+anghami = { path = "crates/anghami" }
 apple = { path = "crates/apple" }
 archive = { path = "crates/archive" }
 artwork = { path = "crates/artwork" }

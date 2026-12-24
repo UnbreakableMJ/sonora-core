@@ -77,6 +77,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "anghami"
+version = "0.55.1"
+dependencies = [
+ "agent",
+ "anyhow",
+ "async-trait",
+ "base64 0.23.1",
+ "futures",
+ "log",
+ "music",
+ "open",
+ "reqwest 0.13.5",
+ "ring",
+ "rustls",
+ "serde",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
 name = "annotate-snippets"
 version = "0.12.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
